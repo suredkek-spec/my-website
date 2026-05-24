@@ -1,0 +1,485 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+body {
+    font-family: "Oswald", sans-serif;
+    font-weight: 400;
+}
+
+.hero {
+    position: relative;
+}
+.profilvdele {
+    position: absolute;
+    width: 100px;
+    margin-top: 17px;
+    margin-left: 150px;
+}
+.hero-img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    display: block;
+    filter: brightness(0.5); 
+}
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 0;
+}
+header nav{ 
+    width: 100%;
+
+ }
+ header nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+    margin-left: 600px;
+    width: 100vh;
+ }
+header nav ul i {
+    display: inline-block;
+    color: #3C3C3B;
+}
+
+header nav ul li a:not(.btn):hover {
+    border-bottom: 5px solid #0F5441;
+}
+header nav ul li a {
+    color: #3C3C3B;
+    font-size: 21px;
+}
+header nav ul li a.btn {
+     background-color: #1da57e;
+     padding: 7px 15px;
+     border-radius: 5px;
+     transition: all 500ms ease;
+     color: white;
+}
+header nav ul li a.btn:hover {
+    background: #16ce9a;
+
+}
+
+.container {
+    width: 1400px;
+    margin: 0 auto;
+    
+
+}
+.container {
+    color: #3C3C3B;
+    font-size: large;
+}
+.hero-text {
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    font-size: 40px;
+    white-space: nowrap;
+    filter: drop-shadow(2px 2px 5px rgba(0, 0, 0, 0.719));
+
+    
+}
+.text {
+    position: absolute;
+    top: 34%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    font-size: 40px;
+}
+.icon {
+    position: absolute;
+    top: 57%;
+    left: 22%;
+    font-size: 90px;
+    color: #1da57e;
+    display: flex;
+    gap: 390px;
+    filter: drop-shadow(2px 2px 5px rgba(0, 0, 0, 0.719));
+}
+.text1{ 
+    position: absolute;
+    top: 70%;
+    left: 12%;
+    color: aliceblue;
+    width: 440px;
+    font-size: 38px;
+    text-align: center;
+    
+ 
+}
+.text2 {
+    position: absolute;
+    top: 70%;
+    left: 38%;
+    color: aliceblue;
+    width: 440px;
+    font-size: 38px;
+    text-align: center;
+
+    
+ 
+}
+.text3 {
+    position: absolute;
+    top: 70%;
+    left: 64%;
+    color: aliceblue;
+    width: 440px;
+    font-size: 38px;
+    text-align: center;
+
+    
+ 
+}
+a {
+    text-decoration: none;
+}
+
+.wrapper {
+    width: 100%;
+}
+/* новый страница */
+.block img, .Examples img {
+    transform: scale(1.05);
+    transition: transform 400ms ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: "Oswald", sans-serif;
+    font-weight: 400;
+}
+
+.hero {
+    position: relative;
+}
+.profilvdele {
+    position: absolute;
+    width: 100px;
+    margin-top: 17px;
+    margin-left: 150px;
+}
+.hero-img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    display: block;
+    filter: brightness(0.5); 
+}
+
+
+.container {
+    width: 1400px;
+    margin: 0 auto;
+    
+
+}
+.container {
+    color: #3C3C3B;
+    font-size: large;
+}
+.hero-text {
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    font-size: 40px;
+    white-space: nowrap;
+    filter: drop-shadow(2px 2px 5px rgba(0, 0, 0, 0.719));
+}
+
+.hero-text p {
+    font-size: 40px;
+}
+
+
+.features-container {
+    position: absolute;
+    top: 57%; 
+    left: 50%;
+    transform: translateX(-50%); 
+    width: 1400px; 
+    
+    display: flex;
+    justify-content: space-between; 
+    gap: 40px; 
+}
+
+
+.feature-card {
+    width: 440px; 
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    text-align: center;
+}
+
+.features-grid {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 40px;
+}
+
+
+.feature-card i {
+    font-size: 90px;
+    color: #1da57e;
+    margin-bottom: 25px; 
+    filter: drop-shadow(2px 2px 5px rgba(0, 0, 0, 0.719));
+}
+
+
+.feature-card p {
+    color: aliceblue;
+    font-size: 38px;
+    line-height: 1.2; 
+}
+
+a {
+    text-decoration: none;
+}
+
+.wrapper {
+    width: 100%;
+}
+/* новый раздел */
+
+.background1 {
+    width: 100%;
+    min-height: 100vh; 
+    
+    
+    background-image: url('../img/background.jpg'); 
+    
+    background-size: cover;       
+    background-position: center;  
+    background-repeat: no-repeat; 
+    background-attachment: fixed;
+}
+.background img { 
+    margin-top: 100px;
+}
+.block img, .Examples img {
+    transition: transform 400ms ease;
+}
+
+.block img:hover, .Examples img:hover {
+    transform: scale(1.05)
+}
+.works-section {
+    position: relative;   
+    width: 100%;
+}
+.Examples {
+    text-align: center;
+    color: #18ac82;
+  
+    font-size: 25px;
+   
+
+
+}
+.leaf {
+    position: absolute;   
+    top: 0;         
+    left: 50%;           
+    width: 100vw;        
+    transform: translateX(-50%); 
+    
+    height: 100%;        
+    overflow: hidden;     
+    z-index: 0;          
+    pointer-events: none; 
+}
+.leaf img {
+    display: block;       
+    width: 100%;          
+    height: 100%;         
+    object-fit: cover;    
+    object-position: center top;
+}
+.Examples h2{
+     padding-top: 40px ;
+     font-size: 60px;
+     font-weight: 700;
+
+     color: #222;
+
+     text-align: center;
+
+     line-height: 1.1;
+
+}
+
+.example1 {
+    filter: drop-shadow(2px 2px 5px rgba(0, 0, 0, 0.519));
+    padding: 50px 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    gap: 100px;
+    justify-items: center;
+    border-radius: 30px;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+
+@property --gradient-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+
+.block {
+    width: 100%;
+    max-width: 450px;
+    aspect-ratio: 410/ 710;
+    position: relative;
+    border-radius: 20px;
+    transition: transform 400ms ease;
+
+}
+.block img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+    position: relative; 
+    z-index: 1;        
+}
+
+
+.block::before {
+    content: '';
+    position: absolute;
+    
+    
+    top: -6px;
+    left: -6px;
+    right: -6px;
+    bottom: -6px;
+    border-radius: 26px; 
+    
+    background: conic-gradient(from var(--gradient-angle), #1da57e, #16ce9a, #0f5441, #1da57e);
+    z-index: -1; 
+    opacity: 0;
+    transition: opacity 400ms ease;
+}
+
+
+
+.block:hover {
+    transform: scale(1.05);
+}
+
+
+.block:hover::before {
+    opacity: 1;
+    animation: spinGradient 3s linear infinite;
+    transform: scale(1.05);
+}
+
+
+@keyframes spinGradient {
+    0% { --gradient-angle: 0deg; }
+    100% { --gradient-angle: 360deg; }
+}
+/* новая страницы */
+.ourdeals {
+    text-align: center;  
+    font-size: 30px;      
+    font-weight: 700;
+    margin-top: 50px;
+}
+.ourdeals h2 {
+   
+    font-size: 50px;
+    font-weight: 700;
+    margin-top: 40px;
+    color: #3C3C3B;
+    
+    display: inline-block;          
+    border-bottom: 4px solid #16ce9a; 
+    padding-bottom: 7px;  
+    border-radius: 3px;
+}
+.deals img:hover, .Examples img:hover {
+    transform: scale(1.05);
+    transition: transform 400ms ease;
+}
+
+.deals {
+    padding-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 300px));
+    gap: 40px;
+    justify-content: center;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.deal-card {
+    width: 100%;
+    max-width: 300px;
+    background-color: rgb(255, 255, 255); 
+    border-radius: 20px;
+    overflow: hidden; 
+    filter: drop-shadow(2px 2px 5px rgba(0, 0, 0, 0.2));
+    display: flex;
+    flex-direction: column;
+}
+
+.deal-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: transform 400ms ease; 
+    display: block;
+}
+
+.deal-card:hover img {
+    transform: scale(1.08);
+}
+
+
+.deal-text {
+    height: 70px;
+    padding: 20px;
+    display: flex;
+    align-items: center;     
+    justify-content: center; 
+    background-color: rgb(255, 255, 255);
+}
+
+
+.deal-text h3 {
+    font-size: 24px;
+    color: #3C3C3B;
+    font-weight: 600;
+    text-align: center;
+}
